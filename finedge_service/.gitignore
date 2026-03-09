@@ -1,0 +1,32 @@
+# Rust/Cargo
+/target/
+**/*.rmeta
+**/*.rlib
+
+# Do not ignore Cargo.lock for applications if you want reproducible builds.
+
+# dotenv
+.env
+# .env.*
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# SQLite DB (if ever used locally)
+*.db
+
+# Migrations generated files
+# keep sql files, ignore compiled migration artifacts if any
+
+# Optional: ignore build artifacts from CI
+dist/
+
